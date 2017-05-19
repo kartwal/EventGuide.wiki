@@ -8,6 +8,8 @@ On the top-right is button for creating new event. On bottom is button for log o
 
 For create event you must provide several informations.
 
+Remember - event must be accepted by admin before other users can see it.
+
 * Event Title
 * Event Description
 * Latitude 
