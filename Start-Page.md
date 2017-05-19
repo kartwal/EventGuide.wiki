@@ -5,4 +5,4 @@ From menu on right you can navigate to other pages where you can find informatio
 
 If you find some mistakes, contact us !
 
-Good luck with using our application.
+Good luck
