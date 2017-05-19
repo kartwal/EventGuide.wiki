@@ -1,0 +1,1 @@
+![](http://kartwal.ayz.pl/scrwiki/details.png)
